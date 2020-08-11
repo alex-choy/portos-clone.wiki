@@ -22,6 +22,26 @@
 
 * association to a shopping cart? is it a session?
 
+## `shopping_cart`
+| **Name**          | **Data Type** |**Details**  |
+| ------------------|:-------------:| :-----|
+| `id`              | integer       | not null, primary key |
+| `user_id`         | integer       | not null, indexed |
+| `shopping_cart_id`| integer       | not null |
+| `created_at`      | datetime      | not null |
+| `updated_at`      | datetime      | not null |
+
+## `order_ids`
+| **Name**          | **Data Type** |**Details**  |
+| ------------------|:-------------:| :-----|
+| `id`              | integer       | not null, primary key |
+| `purchaser_id`    | integer       | not null, indexed |
+| `transaction_id`  | integer       | not null, indexed |
+| `created_at`      | datetime      | not null |
+| `updated_at`      | datetime      | not null |
+* `purchaser_id` refers to `users`
+* `transaction_id` refers to `transactions`
+* index on [:purchaser_id, :transaction_id], unique: true
 
 ## `transactions`
 | **Name**          | **Data Type** |**Details**  |
@@ -40,12 +60,4 @@
 * index on `food_item_id` 
 * index on `shopping_cart_id`
 
-## `shopping_cart`
-| **Name**          | **Data Type** |**Details**  |
-| ------------------|:-------------:| :-----|
-| `id`              | integer       | not null, primary key |
-| `user_id`         | integer       | not null, indexed |
-| `shopping_cart_id`| integer       | not null |
-| `created_at`      | datetime      | not null |
-| `updated_at`      | datetime      | not null |
 

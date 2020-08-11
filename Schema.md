@@ -1,4 +1,4 @@
-# `Users`
+## `Users`
 | **Name**          | **Data Type** |**Details**                |
 | ------------------|:-------------:| -------------------------:|
 | `id`              | integer       | not null, primary key     |
@@ -7,7 +7,7 @@
 | `session_token`   | string        | not null, indexed, unique |
 
 
-# `FoodItem`
+## `FoodItem`
 | **Name**          | **Data Type** |**Details**  |
 | ------------------|:-------------:| -----:|
 | `id`              | integer       | not null, primary key |

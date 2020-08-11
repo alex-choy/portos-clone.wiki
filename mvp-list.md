@@ -1,4 +1,6 @@
-## 7 MVPs
+## MVP List
+PoroSnax is a Porto's Bakery clone, which allows users to act as if they were shopping for and purchasing baked goods online.
+
 1. User Accounts
     * Users can create accounts, login, and logout
     * Guest/demo login to quickly see functionality

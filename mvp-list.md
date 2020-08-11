@@ -7,7 +7,7 @@ PoroSnax is a Porto's Bakery clone, which allows users to act as if they were sh
 
 ### 2. Production README(0.5 days)
 
-**3. Hosting on Heroku(1 day)**
+### 3. Hosting on Heroku(1 day)
 
 ### 4. Product Listings(2 days)
 * Display all available items for sale on menu page, with descriptions and prices

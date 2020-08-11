@@ -15,3 +15,15 @@
 | `price`           | integer       | not null |
 | `image_url`       | string        | not null |
 | `description`     | string        | not null |
+association to a shopping cart? is it a session?
+
+
+## `favorites`
+| **Name**          | **Data Type** |**Details**  |
+| ------------------|:-------------:| -----:|
+| `id`              | integer       | not null, primary key |
+| `name`            | string        | not null, indexed, unique |
+| `price`           | integer       | not null |
+| `image_url`       | string        | not null |
+| `description`     | string        | not null |
+

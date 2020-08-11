@@ -1,29 +1,51 @@
 ## `users`
 | **Name**          | **Data Type** |**Details**                |
-| ------------------|:-------------:| -------------------------:|
+| ------------------|:-------------:| :-------------------------|
 | `id`              | integer       | not null, primary key     |
 | `username`        | string        | not null, indexed, unique |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
+| `created_at`      | datetime      | not null                  |
+| `updated_at`      | datetime      | not null                  |
 
 
-## `foodItem`
+## `food_item`
 | **Name**          | **Data Type** |**Details**  |
-| ------------------|:-------------:| -----:|
+| ------------------|:-------------:| :-----|
 | `id`              | integer       | not null, primary key |
 | `name`            | string        | not null, indexed, unique |
 | `price`           | integer       | not null |
 | `image_url`       | string        | not null |
 | `description`     | string        | not null |
-association to a shopping cart? is it a session?
+| `created_at`      | datetime      | not null |
+| `updated_at`      | datetime      | not null |
+
+* association to a shopping cart? is it a session?
 
 
-## `favorites`
+## `transactions`
 | **Name**          | **Data Type** |**Details**  |
-| ------------------|:-------------:| -----:|
+| ------------------|:-------------:| :-----|
 | `id`              | integer       | not null, primary key |
-| `name`            | string        | not null, indexed, unique |
-| `price`           | integer       | not null |
-| `image_url`       | string        | not null |
-| `description`     | string        | not null |
+| `food_item_id`    | integer       | not null, indexed, foreign key |
+| `purchaser_id`    | integer       | not null, indexed, foreign key |
+| `shopping_cart_id`| integer       | not null, indexed, foreign key |
+| `created_at`      | datetime      | not null |
+| `updated_at`      | datetime      | not null |
+
+* `purchaser_id` references `users`
+* `food_item_id` references `food_item`
+* `shopping_car_id` referencers `shopping_cart`
+* index on `purchaser_id` 
+* index on `food_item_id` 
+* index on `shopping_cart_id`
+
+## `shopping_cart`
+| **Name**          | **Data Type** |**Details**  |
+| ------------------|:-------------:| :-----|
+| `id`              | integer       | not null, primary key |
+| `user_id`         | integer       | not null, indexed |
+| `shopping_cart_id`| integer       | not null |
+| `created_at`      | datetime      | not null |
+| `updated_at`      | datetime      | not null |
 

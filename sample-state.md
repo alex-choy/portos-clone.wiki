@@ -25,12 +25,24 @@
       }
     },
     shoppingCartItems: {
-      'guava cheese roll': 3,
-      'potato ball': 4,
-      'dulce de leche besito cookie': 12
+      1: {
+        id: 1,
+        name: 'guava cheese roll',
+        quantity: 3
+      },
+      2: {
+        id: 2,
+        name: 'potato ball',
+        quantity: 4
+      },
+      3: {
+        id: 8,
+        name: 'dulce de leche besito cookie',
+        quantity: 12
+      },
     }, 
-    previousOrdersId: [10, 32, 75]
-	},
+    previousOrderIds: [10, 32, 75]
+  },
   ui: {
     
   }, 

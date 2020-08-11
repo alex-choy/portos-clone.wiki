@@ -26,10 +26,12 @@
 | **Name**          | **Data Type** |**Details**  |
 | ------------------|:-------------:| :-----|
 | `id`              | integer       | not null, primary key |
-| `user_id`         | integer       | not null, indexed |
+| `user_id`         | integer       | not null, indexed, foreign key |
 | `shopping_cart_id`| integer       | not null |
 | `created_at`      | datetime      | not null |
 | `updated_at`      | datetime      | not null |
+* `user_id` references to `users`
+* index on `user_id`
 
 ## `order_ids`
 | **Name**          | **Data Type** |**Details**  |

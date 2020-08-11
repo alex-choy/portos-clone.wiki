@@ -14,16 +14,16 @@
     *
 
 5. Shopping Cart
-  *
-  *
-  *
+    *
+    *
+    *
 
 6. Online Ordering
-  *
-  * 
-  *
+    *
+    * 
+    *
 
 7. Save Previous Orders
-  *
-  *
-  *
+    *
+    *
+    *

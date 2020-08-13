@@ -5,6 +5,7 @@
 | `username`        | string        | not null, indexed, unique |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
+| `shopping_cart_id`| string        | not null, unique          |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
@@ -14,13 +15,24 @@
 | ------------------|:-------------:| :-----|
 | `id`              | integer       | not null, primary key |
 | `name`            | string        | not null, indexed, unique |
+| `quantity`        | integer       | not null |
 | `price`           | integer       | not null |
 | `image_url`       | string        | not null |
 | `description`     | string        | not null |
 | `created_at`      | datetime      | not null |
 | `updated_at`      | datetime      | not null |
 
-* association to a shopping cart? is it a session?
+
+## `orders`
+| **Name**          | **Data Type** |**Details**  |
+| ------------------|:-------------:| :-----|
+| `id`              | integer       | not null, primary key |
+| `purchaser_id`    | integer       | not null, indexed |
+| `food_item_id`    | integer       | not null, indexed |
+| `created_at`      | datetime      | not null |
+| `updated_at`      | datetime      | not null |
+* `purchaser_id` refers to `users`
+* `food_item_id` refers to `food_items`
 
 ## `shopping_cart`
 | **Name**          | **Data Type** |**Details**  |
@@ -32,18 +44,6 @@
 | `updated_at`      | datetime      | not null |
 * `user_id` references to `users`
 * index on `user_id`
-
-## `order_ids`
-| **Name**          | **Data Type** |**Details**  |
-| ------------------|:-------------:| :-----|
-| `id`              | integer       | not null, primary key |
-| `purchaser_id`    | integer       | not null, indexed |
-| `transaction_id`  | integer       | not null, indexed |
-| `created_at`      | datetime      | not null |
-| `updated_at`      | datetime      | not null |
-* `purchaser_id` refers to `users`
-* `transaction_id` refers to `transactions`
-* index on [:purchaser_id, :transaction_id], unique: true
 
 ## `transactions`
 | **Name**          | **Data Type** |**Details**  |

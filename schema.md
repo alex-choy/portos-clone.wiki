@@ -27,8 +27,8 @@
 | **Name**          | **Data Type** |**Details**  |
 | ------------------|:-------------:| :-----|
 | `id`              | integer       | not null, primary key |
-| `purchaser_id`    | integer       | not null, indexed |
-| `food_item_id`    | integer       | not null, indexed |
+| `purchaser_id`    | integer       | not null, indexed, foreign key |
+| `food_item_id`    | integer       | not null, indexed, foreign key |
 | `created_at`      | datetime      | not null |
 | `updated_at`      | datetime      | not null |
 * `purchaser_id` refers to `users`

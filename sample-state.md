@@ -1,6 +1,9 @@
 ```
 {
   entities: {
+    users: {
+      currentUser: 23
+    },
     food: {
       1: {
         id: 1,

@@ -10,7 +10,7 @@
 | `updated_at`      | datetime      | not null                  |
 
 
-## `food_item`
+## `food_items`
 | **Name**          | **Data Type** |**Details**  |
 | ------------------|:-------------:| :-----|
 | `id`              | integer       | not null, primary key |

@@ -23,5 +23,5 @@
 ### `orders`
 
 * `POST /api/orders` - place a new order
-* `GET /api/orders/:order_id` - get an order
-* 
+
+Note: `orders` does not require a `GET /api/orders/:order_id` route. We will store a `user`'s orderIds in the state.

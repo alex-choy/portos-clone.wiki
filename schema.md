@@ -28,11 +28,22 @@
 | ------------------|:-------------:| :-----|
 | `id`              | integer       | not null, primary key |
 | `purchaser_id`    | integer       | not null, indexed, foreign key |
-| `food_item_id`    | integer       | not null, indexed, foreign key |
 | `created_at`      | datetime      | not null |
 | `updated_at`      | datetime      | not null |
 * `purchaser_id` refers to `users`
+
+## `ordered_food_items`
+| **Name**          | **Data Type** |**Details**  |
+| ------------------|:-------------:| :-----|
+| `id`              | integer       | not null, primary key |
+| `order_id`        | integer       | not null, indexed, foreign key |
+| `food_item_id`    | integer       | not null, indexed, foreign key |
+| `quantity_ordered`| integer       | not null |
+| `created_at`      | datetime      | not null |
+| `updated_at`      | datetime      | not null |
+* `order_id` refers to `orders`
 * `food_item_id` refers to `food_items`
+* index on `[:order_id, :food_item_id], unique: true`
 
 ## `shopping_cart`
 | **Name**          | **Data Type** |**Details**  |

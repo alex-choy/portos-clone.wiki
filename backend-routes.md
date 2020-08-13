@@ -8,7 +8,7 @@
 
 ### `users`
 
-* `GET /api/users` - returns the user's profile, containing user's information and their previous orders
+* `GET /api/users/:user_id` - returns the user's profile, containing user's information and their previous orders
 * `POST /api/users` - create a user account
 
 ### `session`
@@ -25,5 +25,15 @@
 
 * `POST /api/orders` - place a new order
 * `GET /api/users/:user_id/orders` - get a user's orders
+
+### `ordered_food_items`
+
+* `GET /api/:user_id/orders/:order_id/ordered_food_items` - get items of a specific order
+* `POST /api/ordered_food_items` - create new ordered items
+
+### `displayed_food_items`
+
+* `GET /api/displayed_food_items` - get all food items on display
+* `GET /api/displayed_food_items/:displayed_food_item_id` - get a specific displayed food item's information (is this needed?)
 
 Note: `orders` does not require a `GET /api/orders/:order_id` route. We will store a `user`'s orderIds in the state.

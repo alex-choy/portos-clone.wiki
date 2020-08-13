@@ -2,9 +2,18 @@
 {
   entities: {
     users: {
-      currentUser: 23
+      1: {
+        id: 1,
+        username: "babbler",
+        previousOrderIds: [10, 32]
+      },
+      4: {
+        id: 4,
+        username: "kindlegem",
+        previousOrderIds: []                        
+      }  
     },
-    food: {
+    foodItems: {
       1: {
         id: 1,
         name: 'guava cheese roll',
@@ -16,7 +25,7 @@
         id: 2,
         name: 'potato ball',
         price: '1.50',
-        description: 'Fried mashed potato ball filled with a ground meat stuffing',
+        description: 'Fried mashed potato ball, stuffed with ground meat',
         image_url: 'lk83612lkajdsfie.png'
       },
       3: {
@@ -44,14 +53,33 @@
         quantity: 12
       },
     }, 
-    previousOrderIds: [10, 32, 75]
+    orders: {
+      10: {
+        id: 10,
+        foodItemIds: [1, 3, 4, 5]
+      },
+      32: {
+        id: 32,
+        foodItemIds: [9, 14, 25]
+      }
+    },
+    displayedFoodItems: {
+      5: {
+        id: 5,
+        quantity: 25
+      }, 
+      9: {
+        id: 9,
+        quantity: 200
+      }
+    }
   },
   ui: {
     
   }, 
   errors: {
     login: ["Incorrect username/password"],
-    addItemsForm: ["This item is out of stock"],
+    buyItemsForm: ["This item is out of stock"],
     
   },
   session: {

@@ -19,6 +19,7 @@
 ### `food_item`
 
 * `GET /api/food_items/:food_item_id` - get information for that food item
+* `GET /api/orders/:order_id/food_items` - get information for the order's food items
 
 ### `orders`
 

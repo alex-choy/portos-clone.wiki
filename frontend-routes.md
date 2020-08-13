@@ -13,7 +13,7 @@ We will have these routes render the components:
 * `/login`
   * `SessionForm`
 * `/signup`
-  * SessionForm
+  * `SessionForm`
 * `/users/:user_id`
   * `UserInfo`
   * `OrderList`

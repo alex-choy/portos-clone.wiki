@@ -15,23 +15,37 @@
 | ------------------|:-------------:| :-----|
 | `id`              | integer       | not null, primary key |
 | `name`            | string        | not null, indexed, unique |
-| `quantity`        | integer       | not null |
+| `order_id`        | integer       | not null, indexed, foreign key |
 | `price`           | integer       | not null |
 | `image_url`       | string        | not null |
 | `description`     | string        | not null |
 | `created_at`      | datetime      | not null |
 | `updated_at`      | datetime      | not null |
-
+* `order_id` refers to `orders`
 
 ## `orders`
 | **Name**          | **Data Type** |**Details**  |
 | ------------------|:-------------:| :-----|
 | `id`              | integer       | not null, primary key |
 | `purchaser_id`    | integer       | not null, indexed, foreign key |
+| `food_item_id`    | integer       | not null, indexed, foreign key |
+| `quantity`        | integer       | not null |
 | `created_at`      | datetime      | not null |
 | `updated_at`      | datetime      | not null |
 * `purchaser_id` refers to `users`
+* `food_item_id` refers to `food_items`
 
+## `displayed_food_items`
+| **Name**          | **Data Type** |**Details**  |
+| ------------------|:-------------:| :-----|
+| `id`              | integer       | not null, primary key |
+| `food_item_id`    | integer       | not null, indexed, foreign key |
+| `quantity`        | integer       | not null |
+| `created_at`      | datetime      | not null |
+| `updated_at`      | datetime      | not null |
+* `food_item_id` refers to `food_items`
+
+# MIGHT NOT NEED THESE
 ## `ordered_food_items`
 | **Name**          | **Data Type** |**Details**  |
 | ------------------|:-------------:| :-----|

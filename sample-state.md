@@ -1,4 +1,3 @@
-```
 {
   entities: {
     users: {
@@ -36,23 +35,6 @@
         image_url: 'oie232mlkasidfj81.png'
       }
     },
-    shoppingCartItems: {
-      1: {
-        id: 1,
-        name: 'guava cheese roll',
-        quantity: 3
-      },
-      2: {
-        id: 2,
-        name: 'potato ball',
-        quantity: 4
-      },
-      3: {
-        id: 8,
-        name: 'dulce de leche besito cookie',
-        quantity: 12
-      },
-    }, 
     orders: {
       10: {
         id: 10,
@@ -63,14 +45,24 @@
         foodItemIds: [9, 14, 25]
       }
     },
-    displayedFoodItems: {
-      5: {
-        id: 5,
-        quantity: 25
-      }, 
-      9: {
-        id: 9,
-        quantity: 200
+    orderedFoodItemIds: {
+      1: {
+        id: 3, 
+        order_id: 1,
+        food_item_id: 2,
+        quantity: 6
+      },
+      2: {
+        id: 5, 
+        order_id: 1,
+        food_item_id: 4,
+        quantity: 12
+      },
+      3: {
+        id: 9, 
+        order_id: 2,
+        food_item_id: 1,
+        quantity: 60
       }
     }
   },
@@ -84,8 +76,5 @@
   },
   session: {
     currentUserId: 4,
-    shoppingCartId: 58
-      
   }
 }
-```

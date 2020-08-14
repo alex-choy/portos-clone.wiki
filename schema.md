@@ -17,6 +17,7 @@
 | ------------------|:-------------:| :-----|
 | `id`              | integer       | not null, primary key |
 | `name`            | string        | not null, indexed, unique |
+| `quantity`        | integer       | not null |
 | `price`           | integer       | not null |
 | `description`     | string        | not null |
 | `image_url`       | string        | not null |
@@ -45,45 +46,5 @@
 * `order_id` refers to `orders`
 * `food_item_id` refers to `food_items`
 * index on `[:order_id, :food_item_id], unique: true`
-
-## `displayed_food_items`
-| **Name**          | **Data Type** |**Details**  |
-| ------------------|:-------------:| :-----|
-| `id`              | integer       | not null, primary key |
-| `food_item_id`    | integer       | not null, indexed, foreign key |
-| `quantity`        | integer       | not null |
-| `created_at`      | datetime      | not null |
-| `updated_at`      | datetime      | not null |
-* `food_item_id` refers to `food_items`
-
-# MIGHT NOT NEED THESE
-
-## `shopping_cart`
-| **Name**          | **Data Type** |**Details**  |
-| ------------------|:-------------:| :-----|
-| `id`              | integer       | not null, primary key |
-| `user_id`         | integer       | not null, indexed, foreign key |
-| `shopping_cart_id`| integer       | not null |
-| `created_at`      | datetime      | not null |
-| `updated_at`      | datetime      | not null |
-* `user_id` references to `users`
-* index on `user_id`
-
-## `transactions`
-| **Name**          | **Data Type** |**Details**  |
-| ------------------|:-------------:| :-----|
-| `id`              | integer       | not null, primary key |
-| `food_item_id`    | integer       | not null, indexed, foreign key |
-| `purchaser_id`    | integer       | not null, indexed, foreign key |
-| `shopping_cart_id`| integer       | not null, indexed, foreign key |
-| `created_at`      | datetime      | not null |
-| `updated_at`      | datetime      | not null |
-
-* `purchaser_id` references `users`
-* `food_item_id` references `food_item`
-* `shopping_car_id` referencers `shopping_cart`
-* index on `purchaser_id` 
-* index on `food_item_id` 
-* index on `shopping_cart_id`
 
 

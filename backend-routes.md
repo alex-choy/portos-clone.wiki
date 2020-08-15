@@ -24,9 +24,7 @@
 ### `orders`
 
 * `POST /api/orders` - new order
+* 'PATCH /api/orders/:order_id` - update order
+* 'DELETE /api/orders/:order_id` - delete order
 
 Note: `orders` does not require a `GET /api/orders/:order_id` route. We will store a `user`'s orderIds in the state.
-
-### `ordered_food_items`
-
-* `POST /api/ordered_food_items` - create new ordered items

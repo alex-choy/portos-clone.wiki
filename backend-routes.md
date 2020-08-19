@@ -19,6 +19,7 @@
 ### `food_items`
 
 * `GET /api/food_items/:id` - show food item
+* `GET /api/food_items/` - show all food item
 * `GET /api/orders/:order_id/food_items` - index the order's food items
 
 ### `orders`

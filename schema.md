@@ -16,6 +16,7 @@
 | **Name**          | **Data Type** |**Details**  |
 | ------------------|:-------------:| :-----|
 | `id`              | integer       | not null, primary key |
+| `category_id`     | integer       | not null, indexed, foreign_key |  
 | `name`            | string        | not null, indexed, unique |
 | `quantity`        | integer       | not null |
 | `price`           | integer       | not null |
@@ -23,6 +24,18 @@
 | `image_url`       | string        | not null |
 | `created_at`      | datetime      | not null |
 | `updated_at`      | datetime      | not null |
+* `category_id` refers to `categories`
+* index on `category_id`
+
+
+## `categories`
+| **Name**          | **Data Type** |**Details**  |
+| ------------------|:-------------:| :-----|
+| `id`              | integer       | not null, primary key |
+| `name`            | string        | not null, unique |
+| `created_at`      | datetime      | not null |
+| `updated_at`      | datetime      | not null |
+
 
 ## `orders`
 | **Name**          | **Data Type** |**Details**  |
@@ -47,5 +60,6 @@
 * `order_id` refers to `orders`
 * `food_item_id` refers to `food_items`
 * index on `[:order_id, :food_item_id], unique: true`
+
 
 

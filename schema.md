@@ -42,7 +42,8 @@
 | ------------------|:-------------:| :-----|
 | `id`              | integer       | not null, primary key |
 | `buyer_id`        | integer       | not null, indexed, foreign key |
-| `notes`           | text          | not null |
+| `notes`           | text          |  |
+| `pickup_time`     | string        | not null |
 | `created_at`      | datetime      | not null |
 | `updated_at`      | datetime      | not null |
 * `buyer_id` refers to `users`

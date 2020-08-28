@@ -16,7 +16,7 @@ PoroSnax is a Porto's Bakery clone, which allows users to act as if they were sh
 
 ### 5. Shopping Cart(2 days)
 * Keep track of items a user intends to purchase
-* Add/remove/modify items from the cart (CRUD)
+* Add/remove/modify items from the cart
 * Display shopping cart on a page to list selected items
 * Shopping cart dropdown in the navbar that can be seen anywhere on the website (?) 
 
@@ -29,4 +29,5 @@ PoroSnax is a Porto's Bakery clone, which allows users to act as if they were sh
 ### 7. Save Previous Orders(1 day)
 * After ordering, save purchased items in a transactions table
 * Display a user's receipts from previous orders 
-* Show information from the transaction (price, address, order notes, etc)
+* Show information from the transaction (price, order notes, etc)
+* Update order notes, an delete previous orders (CRUD)
